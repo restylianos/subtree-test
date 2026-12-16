@@ -1,1 +1,1 @@
-both tracked correctly via single commit check "../in_together.php"
+both tracked correctly via single commit check "weddings/in_together.php"
